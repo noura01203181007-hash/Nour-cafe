@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Aura Café menu featuring specialty espresso, iced lattes, and fresh pastries.">
+  <title>Aura Café | Menu</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">Aura Café</a>
+      <button id="menu-toggle" aria-label="Toggle Menu">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="reservation.html">Reservation</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><button id="theme-toggle">🌙 Dark Mode</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Our Menu</h1>
+    <p>Filter by category to find your favorite drink or treat.</p>
+
+    <div style="margin: 1.2rem 0; display: flex; gap: 0.5rem; flex-wrap: wrap;">
+      <button class="filter-btn" data-category="all" style="padding: 0.5rem 1rem; cursor: pointer;">All</button>
+      <button class="filter-btn" data-category="coffee" style="padding: 0.5rem 1rem; cursor: pointer;">Coffee</button>
+      <button class="filter-btn" data-category="dessert" style="padding: 0.5rem 1rem; cursor: pointer;">Desserts</button>
+    </div>
+
+    <div class="grid-cards">
+      <div class="card menu-item" data-category="coffee">
+        <img src="images/caramel-macchiato.jpg" alt="Caramel Macchiato topped with caramel drizzle" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px; margin-bottom: 0.8rem;">
+        <h3>Caramel Macchiato</h3>
+        <p>Steamed milk with vanilla syrup, rich espresso, and caramel drizzle.</p>
+        <strong>$4.75</strong>
+      </div>
+
+      <div class="card menu-item" data-category="coffee">
+        <img src="images/hero-coffee.jpg" alt="Iced Spanish Latte in a clear glass" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px; margin-bottom: 0.8rem;">
+        <h3>Iced Spanish Latte</h3>
+        <p>Chilled espresso blended with sweetened condensed milk over ice.</p>
+        <strong>$5.00</strong>
+      </div>
+
+      <div class="card menu-item" data-category="coffee">
+        <img src="images/caramel-macchiato.jpg" alt="Classic Espresso shot in a glass mug" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px; margin-bottom: 0.8rem;">
+        <h3>Classic Espresso</h3>
+        <p>Rich, full-bodied single shot roasted in-house every morning.</p>
+        <strong>$3.50</strong>
+      </div>
+
+      <div class="card menu-item" data-category="dessert">
+        <img src="images/kunafa-dessert.jpg" alt="Warm golden cheese kunafa topped with crushed pistachios" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px; margin-bottom: 0.8rem;">
+        <h3>Pistachio Cheese Kunafa</h3>
+        <p>Crispy golden pastry filled with melted sweet cheese and topped with pistachios.</p>
+        <strong>$5.50</strong>
+      </div>
+
+      <div class="card menu-item" data-category="dessert">
+        <img src="images/hero-coffee.jpg" alt="Golden flaky French butter croissant" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px; margin-bottom: 0.8rem;">
+        <h3>Butter Croissant</h3>
+        <p>Flaky, golden-brown French pastry baked fresh every morning.</p>
+        <strong>$3.25</strong>
+      </div>
+
+      <div class="card menu-item" data-category="dessert">
+        <img src="images/kunafa-dessert.jpg" alt="Signature Oriental dessert plate" style="width: 100%; height: 180px; object-fit: cover; border-radius: 6px; margin-bottom: 0.8rem;">
+        <h3>Signature Honey Kunafa</h3>
+        <p>Warm baked kunafa drizzled with light blossom syrup and roasted nuts.</p>
+        <strong>$4.50</strong>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Aura Café. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
